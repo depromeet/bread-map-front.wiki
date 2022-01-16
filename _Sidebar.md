@@ -8,3 +8,4 @@
 
 ## 정보
  - [React native 패키지를 설치하고 알 수 없는 오류가 발생시](https://github.com/depromeet/bread-map-front/wiki/React-native-%EC%8B%A4%ED%96%89-%EC%A4%91-%ED%8C%A8%ED%82%A4%EC%A7%80%EB%A5%BC-%EC%84%A4%EC%B9%98%ED%95%98%EA%B3%A0-%EC%95%8C-%EC%88%98-%EC%97%86%EB%8A%94-%EC%98%A4%EB%A5%98%EA%B0%80-%EB%B0%9C%EC%83%9D%EC%8B%9C)
+ - [React-native-router-flux](https://github.com/depromeet/bread-map-front/wiki/react-native-router-flux)
