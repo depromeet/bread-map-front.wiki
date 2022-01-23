@@ -17,8 +17,8 @@ Matching Java Virtual Machines (1):
 ```
 // Users/${유저}/.bash_profile
 
-export JAVA_HOME=$HOME/Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
-export ANDROID_SDK_HOME=$HOME/Library/Android/sdk
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_202.jdk/Contents/Home
+export ANDROID_SDK_HOME=/Library/Android/sdk
 
 export PATH=$PATH:$JAVA_HOME/bin
 export PATH=$PATH:$ANDROID_SDK_HOME
