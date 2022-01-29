@@ -108,8 +108,7 @@ Xcode에서 프로젝트를 켜고 Manage Schemes를 선택합니다.
 > Edit Scheme를 통해 설정을 하고 Duplicate Schemes를 해서 사용해도 됩니다 :)
 > 단 스키마의 명칭은 꼭 구분해주세요
 
-![image-20220129184056518](/Users/hanch/Library/Application Support/typora-user-images/image-20220129184056518.png)
-
+![image-20220129184056518](https://user-images.githubusercontent.com/38929712/151656642-2c0f2e2f-393d-4dcb-98c8-0855fad8ac4a.png)
 
 
 아래와 같이 Schemes를 구분해주고 사용하는 env 구분만큼 추가해줍니다. (ex: ~~development, ~~production, ~~staging)
@@ -117,14 +116,12 @@ Xcode에서 프로젝트를 켜고 Manage Schemes를 선택합니다.
 
 > 스키마를 추가하는 버튼은 Edit버튼 위에 + 버튼입니다. 
 
-![image-20220129184202542](/Users/hanch/Library/Application Support/typora-user-images/image-20220129184202542.png)
-
+![image-20220129184202542](https://user-images.githubusercontent.com/38929712/151656644-a6d938d8-c08f-43c4-a5db-39d89f2c0a2f.png)
 
 
 이제 추가된 스키마중 하나를 선택하고 `Edit`를 누르시면 아래와 같은 화면이 나타납니다.
 
-![image-20220129184515830](/Users/hanch/Library/Application Support/typora-user-images/image-20220129184515830.png)
-
+![image-20220129184515830](https://user-images.githubusercontent.com/38929712/151656646-d482bb1a-27f7-4809-ab3d-b4546093d4ca.png)
 
 
 오른쪽 사이드 바에  있는 `Build -> Pre-actions`에서 아래와 같이 Script를 추가해줍니다.   
@@ -140,7 +137,7 @@ echo ".env.dev" > /tmp/envfile
 동일한 env를 가지는경우 아래 보이는 `Duplicate Scheme`를 선택하시면 동일한 내용이 자동 복사됩니다.
 
 > 스크립트 추가는 아래 보이는 Duplicate Scheme 위에 + 버튼입니다.
-
+![image-20220129184718067](https://user-images.githubusercontent.com/38929712/151656634-b8cd84fa-4462-4022-87e7-0abdd539b37c.png)
 
 
 ## Use IOS
