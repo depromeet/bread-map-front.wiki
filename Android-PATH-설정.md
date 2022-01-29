@@ -7,6 +7,7 @@ mac 기준 android 설정
 -> 아무것도 안나오면 자바 다운로드 필요
 [자바 1.8 받으로가기](https://www.oracle.com/java/technologies/downloads/#java8-mac)
 
+아래와 같은 문구가 나오면 다음으로 진행
 ```
 Matching Java Virtual Machines (1):
 1.8.0_272 (x86_64) "AdoptOpenJDK" - "AdoptOpenJDK 8" /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
