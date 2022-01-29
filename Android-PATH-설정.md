@@ -10,10 +10,10 @@ mac 기준 android 설정
 아래와 같은 문구가 나오면 다음으로 진행
 ```
 Matching Java Virtual Machines (1):
-1.8.0_272 (x86_64) "AdoptOpenJDK" - "AdoptOpenJDK 8" /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
+1.8.0_272 (x86_64) "AdoptOpenJDK" - "AdoptOpenJDK 8" /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home
 ```
 
-경로 복사하기 `/Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin/Contents/Home`
+경로 복사하기 `/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home`
 폴더 중간에 띄어쓰기가 있다면 `\ `형태로 변경
 
 ```
