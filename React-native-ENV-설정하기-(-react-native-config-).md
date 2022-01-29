@@ -17,6 +17,18 @@ npx pod-install ios
 cd ios && pod install
 ```
 
+## Package.json
+```
+"scripts": {
+    "android:prod": "react-native run-android --variant=prodDebug",
+    "android:prod-release": "react-native run-android --variant=prodRelease",
+    "android:dev": "react-native run-android --variant=devDebug",
+    "android:dev-release": "react-native run-android --variant=devRelease",
+    "ios:dev": "react-native run-ios --scheme scehemeNameDev",
+    "ios:prod": "react-native run-ios --scheme scehemeNameProd",
+}
+```
+
 
 
 ## Root Folder
@@ -47,6 +59,7 @@ project(':react-native-config').projectDir = new File(rootProject.projectDir, '.
 //./android/app/build.gradle
 apply plugin: "com.android.application"
 //환경 구분을 위해 추가해줍니다.
+//dev와 prod는 package.json의 sciprts 부분에서 사용될 명칭입니다 !
 project.ext.envConfigFiles = [
     dev: ".env.dev",
     prod: ".env.prod",
