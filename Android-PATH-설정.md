@@ -5,6 +5,7 @@ mac 기준 android 설정
 /usr/libexec/java_home -V | grep jdk
 ```
 -> 아무것도 안나오면 자바 다운로드 필요
+[자바 1.8 받으로가기](https://www.oracle.com/java/technologies/downloads/#java8-mac)
 
 ```
 Matching Java Virtual Machines (1):
